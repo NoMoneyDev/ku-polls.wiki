@@ -1,0 +1,1 @@
+A description of how you will perform the project, schedule of how/when you will implement the features, and goals.
