@@ -1,0 +1,1 @@
+describes the purpose, goals, and “vision” of the project.
