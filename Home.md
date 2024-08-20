@@ -1,6 +1,6 @@
 Welcome to the ku-polls wiki!
 
 
-- [Vision](../Vision)
-- [Requirements](../Requirements)
-- [Project Plan](../Project%20Plan)
+- [Vision](../../wiki/Vision)
+- [Requirements](../../wiki/Requirements)
+- [Project Plan](../../wiki/Project%20Plan)
