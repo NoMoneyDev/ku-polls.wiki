@@ -111,3 +111,4 @@ These features will not be in the initial release, but may be added to future re
 ## References
 
 1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+2. [ISP Project Vision Sample](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md) has a very good example vision.
