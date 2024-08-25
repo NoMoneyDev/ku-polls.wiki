@@ -5,7 +5,7 @@
 
 # Milestone
 
-[ x ] Poll's questions shows up and users can interact with
+[ ✅ ] Poll's questions shows up and users can interact with
 
 # Features
 
