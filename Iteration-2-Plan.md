@@ -9,6 +9,7 @@
 # Milestone
 
 [ ✅ ] Improved visuals
+
 [ ✅ ] Navigation improved
 
 # Features
