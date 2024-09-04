@@ -5,4 +5,4 @@
 
 ## Iteration 3 Domain Model
 
-![Iteration 3 Domain Model](../../.images/Iteration3.png)
+![Iteration 3 Domain Model](https://github.com/NoMoneyDev/ku-polls/blob/main/.images/Iteration3.png)
