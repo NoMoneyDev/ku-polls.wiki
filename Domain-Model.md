@@ -12,5 +12,5 @@ def votes(choice: Choice): -> int
     '''
     Return the total number of votes for the choice
     '''
-    return choice.vote_set.count()
+    return Vote.objects.filter(choice=choice).count()
 ```
