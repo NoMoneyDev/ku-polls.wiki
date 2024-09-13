@@ -3,6 +3,7 @@
 - [Vision](../wiki/Vision)
 - [Requirements](../wiki/Requirements)
 - [Project Plan](../wiki/Project%20Plan)
+- [Domain Model](../wiki/Domain-Model
 
 # Iterations
 - [Iteration 1 Plan](../wiki/Iteration-1-Plan)
